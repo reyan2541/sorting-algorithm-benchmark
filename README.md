@@ -45,8 +45,8 @@ The accompanying analysis is in `Algorithm Assignment Report.docx`.
 ## 🚀 Run
 
 ```bash
-git clone https://github.com/reyan2541/advanced_Algorithm.git
-cd advanced_Algorithm
+git clone https://github.com/reyan2541/sorting-algorithm-benchmark.git
+cd sorting-algorithm-benchmark
 javac Sort.java
 java Sort
 ```
